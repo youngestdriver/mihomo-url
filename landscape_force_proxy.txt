@@ -1,0 +1,54 @@
+! Title: Landscape Force-Proxy Domain List (AdGuard format)
+! Description: Domains forwarded to Mihomo before cn-direct in Landscape Router
+! Source: youngestdriver/mihomo-url (hk_bank.txt + binance CN collisions)
+! URL: https://cdn.jsdelivr.net/gh/youngestdriver/mihomo-url@main/landscape_force_proxy.txt
+!
+! --- HK Bank (from hk_bank.txt, 44 domains) ---
+||cmbwinglungbank.com^
+||winglungbank.com^
+||hsbc.com.hk^
+||hsbc.com^
+||vv1865.com^
+||hsbc.edge.sdk.awswaf.com^
+||elebank.com^
+||airstarbank.com^
+||bochk.com^
+||hangseng.com^
+||sc.com^
+||sc.com.hk^
+||za.bank^
+||za.group^
+||zaticdn.com^
+||zainvest.group^
+||zajourney.com^
+||mox.com^
+||welab.bank^
+||welabbank.com^
+||antbank.hk^
+||fusion.bank^
+||fusionbank.com^
+||paob.com.hk^
+||pingandb.com^
+||livibank.com^
+||citibank.com.hk^
+||dbs.com.hk^
+||hkbea.com^
+||dahsing.com^
+||ocbc.com^
+||ocbc.com.hk^
+||ocbcwhhk.com^
+||icbcasia.com^
+||asia.ccb.com^
+||cncbinternational.com^
+||hk.cmbchina.com^
+||bankcomm.com.hk^
+||chiyubank.com^
+||ncb.com.hk^
+||shacombank.com.hk^
+||publicbank.com.hk^
+||chbank.com^
+||fubonbank.com.hk^
+!
+! --- Binance (collides with geosite:CN, 2 domains) ---
+||binancezh.kim^
+||binancezh.link^
