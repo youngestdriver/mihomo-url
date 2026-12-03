@@ -104,3 +104,4 @@ payload:
   - DOMAIN,swdist.apple.com
   - DOMAIN,stun.l.google.com
   - DOMAIN-WILDCARD,*.mcdn.bilivideo.cn
+  - DOMAIN-SUFFIX,pearlnetwork.net
