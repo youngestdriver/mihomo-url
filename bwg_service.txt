@@ -1,2 +1,2 @@
 payload:
-  - DOMAIN-SUFFIX,bwg.papercrane.top
+  - DOMAIN-WILDCARD,*.bwg.papercrane.top
