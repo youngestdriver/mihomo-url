@@ -11,7 +11,8 @@ payload:
   - PROCESS-NAME,tailscaled
   - PROCESS-NAME,tailscaled.exe
   - DOMAIN-SUFFIX,bing.com
-  - DOMAIN-SUFFIX,fnos.qzh.su
+  - DOMAIN-SUFFIX,qzh.su
+  - DOMAIN-SUFFIX,papercrane.top
   - DOMAIN-SUFFIX,mynetname.net
   - IP-CIDR,144.34.239.192/32,no-resolve
   - IP-CIDR6,2607:8700:5500:6b82::2/128,no-resolve
@@ -19,11 +20,6 @@ payload:
   - DOMAIN,clientservices.googleapis.com
   - DOMAIN,update.googleapis.com
   - DOMAIN,fonts.googleapis.com
-  - DOMAIN-SUFFIX,hk.qzh.su
-  - DOMAIN-SUFFIX,hk.papercrane.top
-  - DOMAIN-SUFFIX,us.papercrane.top
-  - DOMAIN-SUFFIX,home.qzh.su
-  - DOMAIN-SUFFIX,home.papercrane.top
   - DOMAIN-SUFFIX,pandapt.net
   - DOMAIN-SUFFIX,lemonhd.club
   - DOMAIN-SUFFIX,club.hares.top

@@ -1,4 +1,6 @@
 payload:
+  - DOMAIN-SUFFIX,qzh.su
+  - DOMAIN-SUFFIX,papercrane.top
   - DOMAIN-SUFFIX,fnos.qzh.su
   - DOMAIN-SUFFIX,msftconnecttest.com
   - DOMAIN-SUFFIX,msftncsi.com
