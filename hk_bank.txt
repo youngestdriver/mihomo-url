@@ -43,3 +43,22 @@ payload:
   - DOMAIN-SUFFIX,publicbank.com.hk
   - DOMAIN-SUFFIX,chbank.com
   - DOMAIN-SUFFIX,fubonbank.com.hk
+  - DOMAIN-SUFFIX,bitget.com
+  - DOMAIN-SUFFIX,bitgetapp.com
+  - DOMAIN-SUFFIX,bgstatic.com
+  - DOMAIN-SUFFIX,bitgetimg.com
+  - DOMAIN-SUFFIX,bgportable.com
+  - DOMAIN-SUFFIX,bitget.site
+  - DOMAIN-SUFFIX,bitget.fit
+  - DOMAIN-SUFFIX,bitget.online
+  - DOMAIN-SUFFIX,bitget.org
+  - DOMAIN-SUFFIX,bitget.xyz
+  - DOMAIN-SUFFIX,bgwapi.io
+  - DOMAIN-SUFFIX,bkcode.vip
+  - DOMAIN-SUFFIX,bitkeep.com
+  - DOMAIN-SUFFIX,bitkeep.vip
+  - DOMAIN-SUFFIX,bitkeep.io
+  - DOMAIN-SUFFIX,bitkeep.app
+  - DOMAIN-SUFFIX,bitkeep.org
+  - DOMAIN-SUFFIX,bitkeep.top
+  - DOMAIN-SUFFIX,bitkeep.asia
