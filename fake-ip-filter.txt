@@ -9,7 +9,6 @@ payload:
   - DOMAIN-SUFFIX,njtech.qzh.su
   - DOMAIN-SUFFIX,hk.qzh.su
   - DOMAIN-SUFFIX,hk.papercrane.top
-  - DOMAIN-SUFFIX,us.papercrane.top
   - DOMAIN-SUFFIX,home.qzh.su
   - DOMAIN-SUFFIX,home.papercrane.top
   - DOMAIN-SUFFIX,mynetname.net

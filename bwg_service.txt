@@ -1,2 +1,3 @@
 payload:
   - DOMAIN-WILDCARD,*.bwg.papercrane.top
+  - DOMAIN-WILDCARD,*.us.papercrane.top
