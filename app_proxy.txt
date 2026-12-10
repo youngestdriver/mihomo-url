@@ -17,3 +17,28 @@ payload:
   - DOMAIN-SUFFIX,blutopia.cc
   - DOMAIN-SUFFIX,m-team.cc
   - DOMAIN-SUFFIX,m-team.io
+  # --- 系统更新包与大流量下载 CDN（避开 🏠 住宅IP / AT&T 出口，统一走 🚀 默认代理） ---
+  # Google / Android / Pixel OTA & Chrome / Play / SDK 大包
+  - DOMAIN-SUFFIX,googlezip.net
+  - DOMAIN-SUFFIX,gvt1.com
+  - DOMAIN-SUFFIX,gvt2.com
+  - DOMAIN-SUFFIX,gvt3.com
+  - DOMAIN,dl.google.com
+  - DOMAIN,dl-ssl.google.com
+  - DOMAIN,storage.googleapis.com
+  - DOMAIN,android.googleapis.com
+  - DOMAIN,android.clients.google.com
+  # AI 客户端安装包与发行包（避开 RULE-SET,ai -> 🏠 住宅IP）
+  - DOMAIN,downloads.claude.ai
+  - DOMAIN,download.claude.ai
+  - DOMAIN-SUFFIX,releases.anthropic.com
+  - DOMAIN,downloads.cursor.sh
+  - DOMAIN,downloader.cursor.sh
+  # Linux / 虚拟化 / 容器与开源软件源大包更新
+  - DOMAIN-SUFFIX,proxmox.com
+  - DOMAIN,deb.debian.org
+  - DOMAIN,security.debian.org
+  - DOMAIN,archive.ubuntu.com
+  - DOMAIN,security.ubuntu.com
+  - DOMAIN-SUFFIX,pkgbuild.com
+  - DOMAIN,production.cloudfront.docker.com
