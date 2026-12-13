@@ -106,3 +106,8 @@ payload:
   - DOMAIN,stun.l.google.com
   - DOMAIN-WILDCARD,*.mcdn.bilivideo.cn
   - DOMAIN-SUFFIX,pearlnetwork.net
+  - DOMAIN-SUFFIX,push.apple.com
+  - DOMAIN-SUFFIX,push-apple.com.akadns.net
+  - DOMAIN-SUFFIX,courier-push-apple.com.akadns.net
+  - DOMAIN-SUFFIX,courier2-push-apple.com.akadns.net
+  - DOMAIN-SUFFIX,courier-sandbox-push-apple.com.akadns.net
