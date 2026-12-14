@@ -1,3 +1,8 @@
 payload:
   - DOMAIN-WILDCARD,*.bwg.papercrane.top
   - DOMAIN-WILDCARD,*.us.papercrane.top
+  - AND,((IP-CIDR,144.34.239.192/32,no-resolve),(DST-PORT,22))
+  - AND,((IP-CIDR6,2607:8700:5500:6b82::2/128,no-resolve),(DST-PORT,22))
+  - AND,((IP-CIDR,104.168.88.53/32,no-resolve),(DST-PORT,22))
+  - AND,((IP-CIDR,121.54.188.94/32,no-resolve),(DST-PORT,22))
+  - AND,((IP-CIDR,162.192.190.141/32,no-resolve),(DST-PORT,22))
